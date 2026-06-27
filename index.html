@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveEasy Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>DriveEasy</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Rent Your Dream Car</h1>
+    <p>Affordable • Reliable • Comfortable</p>
+    <a href="#cars"><button>Explore Cars</button></a>
+</section>
+
+<section id="cars">
+    <h2>Available Cars</h2>
+
+    <div class="car-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600" alt="">
+            <h3>Toyota Fortuner</h3>
+            <p>₹3500 / Day</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600" alt="">
+            <h3>BMW X5</h3>
+            <p>₹7000 / Day</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600" alt="">
+            <h3>Hyundai Creta</h3>
+            <p>₹2800 / Day</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="booking">
+
+</section>
+
+
+<section id="booking">
+    <h2>Book Your Car</h2>
+
+    <form>
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <select id="car">
+            <option value="3500">Toyota Fortuner</option>
+            <option value="7000">BMW X5</option>
+            <option value="2800">Hyundai Creta</option>
+        </select>
+
+        <input type="number" id="days" placeholder="Number of Days">
+
+        <button type="button" onclick="calculate()">Calculate Price</button>
+
+    </form>
+
+    <h3 id="result"></h3>
+
+</section>
+<section id="booking">
+
+<div class="form-box">
+    <h2>Login</h2>
+
+    <input type="email" id="loginEmail" placeholder="Email">
+
+    <input type="password" id="loginPassword" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p>Don't have an account?
+        <a href="signup.html">Sign Up</a>
+    </p>
+</div>
+
+
+
+<div class="form-box">
+    <h2>Create Account</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+
+    <input type="email" id="email" placeholder="Email">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="signup()">Sign Up</button>
+
+    <p>Already have an account?
+        <a href="login.html">Login</a>
+    </p>
+</div>
+
+
+
+
+
+<h2>Book Your Ride</h2>
+
+<div class="booking-box">
+
+<input type="text" placeholder="Pickup Location" id="pickup">
+
+<input type="text" placeholder="Drop Location" id="drop">
+
+<label>Pickup Date</label>
+<input type="date" id="pickupDate">
+
+<label>Return Date</label>
+<input type="date" id="returnDate">
+
+<select id="car">
+    <option value="2800">Hyundai Creta - ₹2800</option>
+    <option value="3500">Toyota Fortuner - ₹3500</option>
+    <option value="7000">BMW X5 - ₹7000</option>
+</select>
+
+<button onclick="bookCar()">Book Now</button>
+
+<h3 id="bookingResult"></h3>
+
+</div>
+
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: driveeasy@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 DriveEasy Car Rental</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
